@@ -394,6 +394,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@commitizen/config@npm:1.0.1":
+  version: 1.0.1
+  resolution: "@commitizen/config@npm:1.0.1"
+  dependencies:
+    strip-json-comments: "npm:^5.1.0"
+  checksum: 10c0/46d28e61073c4cf7880a03e1a94eabdbfff5c9a245f16f84cbef0687432742ca35221b3fc0b090744fa9bad2244bf2f2080eb0e9192cddb8417e31084b398dfd
+  languageName: node
+  linkType: hard
+
 "@commitlint/cli@npm:21.3.0":
   version: 21.3.0
   resolution: "@commitlint/cli@npm:21.3.0"
@@ -2944,7 +2953,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commitizen@npm:^4.0.2, commitizen@npm:^4.0.3":
+"commitizen@npm:^4.0.3":
   version: 4.3.2
   resolution: "commitizen@npm:4.3.2"
   dependencies:
@@ -2967,6 +2976,24 @@ __metadata:
     cz: bin/git-cz
     git-cz: bin/git-cz
   checksum: 10c0/6545bddf925df1c0fe41136d7fc7e7741dc4ebfe43cc86fbaf96d4459bcdf103e0bb06719c82055ad4837cbe1c468af822c326086839c8e7becd56d85e28dd28
+  languageName: node
+  linkType: hard
+
+"commitizen@npm:^6.0.0":
+  version: 6.0.2
+  resolution: "commitizen@npm:6.0.2"
+  dependencies:
+    "@commitizen/config": "npm:1.0.1"
+    cachedir: "npm:2.4.0"
+    dedent: "npm:1.7.2"
+    detect-indent: "npm:7.0.2"
+    inquirer: "npm:8.2.7"
+    minimist: "npm:1.2.8"
+  bin:
+    commitizen: bin/commitizen
+    cz: bin/git-cz
+    git-cz: bin/git-cz
+  checksum: 10c0/55acee43082fa49bbbbd07426d3b54be80037a9d363f90ce5255ddf666a492782f020bedaf75f28ad6c0d58adda09c1ec25a49560baf4270e044cf243a740641
   languageName: node
   linkType: hard
 
@@ -3256,7 +3283,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dedent@npm:^1.6.0":
+"dedent@npm:1.7.2, dedent@npm:^1.6.0":
   version: 1.7.2
   resolution: "dedent@npm:1.7.2"
   peerDependencies:
@@ -3305,7 +3332,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"detect-indent@npm:^7.0.2":
+"detect-indent@npm:7.0.2, detect-indent@npm:^7.0.2":
   version: 7.0.2
   resolution: "detect-indent@npm:7.0.2"
   checksum: 10c0/adb1334ca3fe516dc6817aff0a777540b88643ab92fe13a72d0f5d12721ca796ffdd0e5fedb7b45e6e82657156c6ad44f5d5758157f0439532ae7d07b595146b
@@ -4895,7 +4922,7 @@ __metadata:
     "@typescript-eslint/eslint-plugin": "npm:8.74.0"
     "@typescript-eslint/parser": "npm:8.74.0"
     commit-and-tag-version: "npm:^13.0.0"
-    commitizen: "npm:^4.0.2"
+    commitizen: "npm:^6.0.0"
     cz-conventional-changelog: "npm:^3.0.2"
     eslint: "npm:9.39.5"
     eslint-config-prettier: "npm:10.1.9"
@@ -6711,6 +6738,13 @@ __metadata:
   version: 3.1.1
   resolution: "strip-json-comments@npm:3.1.1"
   checksum: 10c0/9681a6257b925a7fa0f285851c0e613cc934a50661fa7bb41ca9cbbff89686bb4a0ee366e6ecedc4daafd01e83eee0720111ab294366fe7c185e935475ebcecd
+  languageName: node
+  linkType: hard
+
+"strip-json-comments@npm:^5.1.0":
+  version: 5.1.0
+  resolution: "strip-json-comments@npm:5.1.0"
+  checksum: 10c0/71d4d692bc5fd3a717787cfeae7cd0468c0607c2dd22c0e7ffbafad1bc71aa14c8f817cdcf6d0e217b670d386ce8f1451391fc4e880a3cd46b8f562b4c58aa34
   languageName: node
   linkType: hard
 
