@@ -2912,8 +2912,8 @@ __metadata:
   linkType: hard
 
 "commit-and-tag-version@npm:^13.0.0":
-  version: 13.6.1
-  resolution: "commit-and-tag-version@npm:13.6.1"
+  version: 13.6.2
+  resolution: "commit-and-tag-version@npm:13.6.2"
   dependencies:
     "@conventional-changelog/git-client": "npm:3.2.0"
     "@conventional-changelog/template": "npm:1.4.1"
@@ -2933,7 +2933,7 @@ __metadata:
     yargs: "npm:^18.2.1"
   bin:
     commit-and-tag-version: bin/cli.js
-  checksum: 10c0/78a9141167153334652b1b363f8a6a61315f543cd00b9172562f232a1e86f588c04663743ee70d3158d5a91e2d6f3f7d2b699de8568489f0dd55772d7606c719
+  checksum: 10c0/de8a7de702c0af2cc81468c07443d7a747a6ca23487eeb30532ca85d7f1953cb8ee76da939de808d37dfa2f95c829fb61aa58f869d75645b4fe06e71e4612c4e
   languageName: node
   linkType: hard
 
