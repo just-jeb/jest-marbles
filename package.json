@@ -97,7 +97,7 @@
     "@typescript-eslint/eslint-plugin": "8.77.0",
     "@typescript-eslint/parser": "8.77.0",
     "commit-and-tag-version": "^13.0.0",
-    "commitizen": "^4.0.2",
+    "commitizen": "^6.0.0",
     "cz-conventional-changelog": "^6.0.0",
     "eslint": "9.39.5",
     "eslint-config-prettier": "10.2.0",
