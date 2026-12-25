@@ -8,6 +8,11 @@
   ],
   "dependencyDashboard": false,
   "prHourlyLimit": 3,
+  "minimumReleaseAge": "1 day",
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": true
+  },
   "packageRules": [
     {
       "matchUpdateTypes": ["minor", "patch"],
