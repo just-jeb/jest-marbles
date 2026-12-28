@@ -109,7 +109,7 @@
     "prettier": "3.10.3",
     "rxjs": "7.8.2",
     "shx": "^0.4.0",
-    "ts-jest": "29.4.15",
+    "ts-jest": "29.4.16",
     "tsup": "^9.0.0",
     "typescript": "6.0.3",
     "typescript-eslint": "8.77.0"
