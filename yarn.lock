@@ -3260,8 +3260,8 @@ __metadata:
   linkType: hard
 
 "commit-and-tag-version@npm:^13.0.0":
-  version: 13.6.2
-  resolution: "commit-and-tag-version@npm:13.6.2"
+  version: 13.6.3
+  resolution: "commit-and-tag-version@npm:13.6.3"
   dependencies:
     "@conventional-changelog/git-client": "npm:3.2.0"
     "@conventional-changelog/template": "npm:1.4.1"
@@ -3270,7 +3270,7 @@ __metadata:
     conventional-changelog-config-spec: "npm:2.1.0"
     conventional-changelog-conventionalcommits: "npm:10.4.1"
     conventional-recommended-bump: "npm:12.1.1"
-    detect-indent: "npm:^7.0.2"
+    detect-indent: "npm:^8.0.0"
     detect-newline: "npm:^4.0.1"
     dotgitignore: "npm:^2.1.0"
     fast-xml-parser: "npm:^5.12.1"
@@ -3281,7 +3281,7 @@ __metadata:
     yargs: "npm:^18.2.1"
   bin:
     commit-and-tag-version: bin/cli.js
-  checksum: 10c0/de8a7de702c0af2cc81468c07443d7a747a6ca23487eeb30532ca85d7f1953cb8ee76da939de808d37dfa2f95c829fb61aa58f869d75645b4fe06e71e4612c4e
+  checksum: 10c0/5b607ead501010738f13a47e58874cff93da375d51717bd23d449bea6137615dde68014c2508b65ae69a8dafb8bdde256023129e1858e9b303ac4b6093a19b55
   languageName: node
   linkType: hard
 
@@ -3602,10 +3602,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"detect-indent@npm:7.0.2, detect-indent@npm:^7.0.2":
+"detect-indent@npm:7.0.2":
   version: 7.0.2
   resolution: "detect-indent@npm:7.0.2"
   checksum: 10c0/adb1334ca3fe516dc6817aff0a777540b88643ab92fe13a72d0f5d12721ca796ffdd0e5fedb7b45e6e82657156c6ad44f5d5758157f0439532ae7d07b595146b
+  languageName: node
+  linkType: hard
+
+"detect-indent@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "detect-indent@npm:8.0.0"
+  checksum: 10c0/da1f77cebc7de7ead6974fba7772dd449d12fa356e0d14dbbf7e3b6661cbd0f28a191bc105bcff3f4b3a3f4f99491bf0f33bf435f56b1909400be85a715564de
   languageName: node
   linkType: hard
 
