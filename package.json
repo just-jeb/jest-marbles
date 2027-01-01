@@ -99,7 +99,7 @@
     "commitizen": "^6.0.0",
     "cz-conventional-changelog": "^6.0.0",
     "eslint": "9.39.5",
-    "eslint-config-prettier": "10.2.0",
+    "eslint-config-prettier": "10.3.0",
     "eslint-plugin-prettier": "5.5.7",
     "globals": "17.15.1",
     "husky": "9.1.7",
